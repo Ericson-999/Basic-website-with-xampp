@@ -1,0 +1,157 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    align-items: center;
+    justify-content: center;
+}
+/*debugging regions*/
+header {
+    /*border: 1px solid #ffffff;*/
+    color: #ffffff;
+    width: 100%;
+    height: 20vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-family: Arial, sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+.imgheader {
+    border: none;
+    width: 100%;
+    transform: scale(4);
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    -webkit-mask-image: -webkit-linear-gradient(to bottom, black 90%, transparent 100%);
+    mask-image: linear-gradient(to bottom, black 50%, transparent 60%);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.form {
+    border: 1px solid #ffffff;
+    width: 100%;
+    max-width: 80%;
+    height: 99vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin: 2vh auto;
+    position: relative;
+    
+}
+.account {
+    /*border: 1px solid Orange;*/
+    position: absolute;
+    width: 100%;
+    height: 34vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    top: 0;
+    left: 0;
+}
+.account img {
+    position: relative;
+    top: 20%;
+    left: 10px;
+    width: 20%;
+    height: auto;
+}
+.login input:hover,
+.login input:focus {
+    outline: none;
+    border: 4px solid aqua;
+}
+.login-form {
+    border: 1px solid purple;
+    width: 30vw;
+    max-width: 80%;
+    height: 90vh;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    display: flex;
+    position: relative;;
+}
+.loginArea {
+    border: 1px solid aqua;
+    width: 30vw;
+    max-width: 80%;
+    height: 90vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    position: relative;
+    border-radius: 10px;
+}
+.login input {
+    border-radius: 10px;
+    border: 4px solid #ffffff;
+    cursor: text;
+    font-family: Arial;
+    font-size: 30px;
+    display: flex;
+    position: relative;
+    
+}
+.password input {
+    position: relative;
+    width: 100%;
+}
+.show-password {
+    position: absolute;
+    top: 50%;
+    right: 18%;
+    transform: translateY(-50%) scale(0.8);
+    cursor: pointer;
+
+}
+.fp {
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    top: 48.5vh;
+    font-size: 12px;
+    cursor: pointer;
+    
+}
+.submit {
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    height: 5vh;
+    position: relative;
+    font-size: 20px;
+}
+.submit:hover {
+    background-color: aqua;
+}
+.submit:active {
+    background-color: aqua;
+}
+.submit:focus {
+    outline: none;
+}
+.reg {
+    /*border: 2px solid purple;*/
+    position: absolute;
+    top: 63%;
+    left: 17%;
+}
+.reg a {
+    color: aqua;
+    cursor: pointer;
+}
+.reg span {
+    font-size: 80%;
+}
